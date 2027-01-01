@@ -5,7 +5,7 @@ on:
   #  - cron: "40 16 * * *"
 jobs:
   run_scan:
-    uses: zjtcfy/template/.github/workflows/reuse-scan.yml@main
+    uses: ykyfy1/template/.github/workflows/reuse-scan.yml@main
     with:
       CITY: Sichuan
       OPERATOR: dianxin
